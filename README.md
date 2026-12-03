@@ -10,7 +10,7 @@ CraftSim Enhancer is a standalone World of Warcraft Retail companion addon for [
 ## Current compatibility
 
 - Last completed in-game checklist: **120007 (12.0.7)**
-- Current release: **1.7.0**, targeting **120100 and 120105 (12.1.0 and 12.1.5)**
+- Current release: **1.7.1**, targeting **120100, 120105 and 120107 (12.1.0, 12.1.5 and 12.1.7)**
 - Recipe data refreshed October 15, 2026 from client build **12.1.5.70391**: **10,637 catalog records** from Classic through Midnight, including the verified **1,030-recipe / 347-decor** baseline. **2,426** imported records remain catalog-only until their scan data can be resolved.
 - CraftSim compatibility adapters: **26.1.10, 27.0.0, and 27.0.3**
 - CraftSim 27.0.0 core in-game checklist: **passed August 17, 2026**
